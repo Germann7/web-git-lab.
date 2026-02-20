@@ -1,0 +1,5 @@
+# Ignorar archivos de configuración de VSCode
+.vscode/
+
+# Ignorar archivos de compilación
+*.class
